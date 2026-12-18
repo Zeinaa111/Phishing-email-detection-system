@@ -4,13 +4,18 @@ Python-based command line application that utilizes text feature extraction, mac
 
 ## Project Files
 
-* **CLI Module:** Runs the `train`, `scan`, and `report` commands.
-* **Features Module:** Cleans email text and extracts six phishing indicators (length, word count, links, urgency words, uppercase ratio, and exclamation marks).
-* **Model Module:** Trains Logistic Regression and Random Forest classifiers, tunes the detection threshold, and saves the trained model.
-* **Database Module:** Saves test results, live scans, predictions, and features in a local SQLite database.
-* **Report Module:** Prints a summary of total emails tested, flagged phishing emails, false positives, and false negatives.
-* **Dataset:** Email dataset archive used for training and testing.
-* **Setup Script:** Single automated script that installs libraries, trains the models, sets up the database, and runs sample scans in one step.
+CLI Module:** Runs the `train`, `scan`, and `report` commands.
+
+Features Module: Performs email cleaning and detects six phishing features (length, word count, links, urgency words, upper case percentage, and exclamation marks).
+
+Model Module: Train Logistic Regression and Random Forest algorithms, adjust the detection threshold, and save the trained model.
+
+Database Module: Store test data, live analysis, predictions, and features in the local SQLite database.
+
+Report Module: Prints the report on total number of emails tested, detected phishing emails, false positives, and false negatives.
+
+Dataset: Email dataset to be used for training and testing.
+Setup Script: One single script to install libraries, train the models, setup the database and perform sample tests.
 
 ## How to Run
 
