@@ -1,6 +1,6 @@
 # Phishing-email-detection-system
 
-A Python command-line tool that detects phishing emails using text feature extraction, machine learning, and a local SQLite database.
+Python-based command line application that utilizes text feature extraction, machine learning and local SQLite database to detect phishing emails.
 
 ## Project Files
 
@@ -14,8 +14,8 @@ A Python command-line tool that detects phishing emails using text feature extra
 
 ## How to Run
 
-1. Run the single setup script to install dependencies, train the model, initialize the database, and run sample scans automatically.
-2. Or run the three commands manually: train on the dataset, scan an email message, and print the database report.
+1. Run the one time initialization script for installing libraries, training the model, initializing the database, and performing sample scans.
+2. Or run the following three commands manually: training on the dataset, scanning an email, and displaying the database report.
 
 ## Results
 
